@@ -1,0 +1,40 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# Python (report_tools)
+__pycache__/
+*.py[cod]
+.venv/
+report_tools/assets/
+
+# Отчёт и бэкапы (код в репозитории, docx — локально)
+*.docx
+*.backup.docx
+_doc_dump.txt
+
+# Cursor / IDE
+.cursor/
+.vscode/
+
+# Временные
+*.log
+Thumbs.db

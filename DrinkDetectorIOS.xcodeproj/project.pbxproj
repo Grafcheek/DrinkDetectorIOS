@@ -1,0 +1,357 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {
+    };
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        75E5B291AAF840EF80C59F7C /* DrinkDetectorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6400EC47CA5C4CB1947FD1D5 /* DrinkDetectorApp.swift */; };
+        41C5B73CA7FF4F73B2753C37 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4BDC842753E493C8B747581 /* Models.swift */; };
+        B99F0217E2E54CF4A61E0EA7 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 174FB2CD0A0A49889C8D9C48 /* RootView.swift */; };
+        6005357F67A74BB8B844B7EC /* DetectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 822A3BE010D84E1D96407518 /* DetectionView.swift */; };
+        34AB39131DEA4E2893496F24 /* CameraPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3CC499B9BB4725859FDE23 /* CameraPreview.swift */; };
+        4303B4FC0EC448C7A746015D /* DrinkCameraController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A48349FB4F4154B168CDA4 /* DrinkCameraController.swift */; };
+        9FDE77CC68004E138C92EC7C /* EventLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB808C395EF9404B8F22D5C0 /* EventLogView.swift */; };
+        D611A63365F6424AAA974377 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96F08655DF5C4C1EB7CA3874 /* SettingsView.swift */; };
+        CDEFFE971E454E89A103192F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2C4FE06538C472A984D701A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        6400EC47CA5C4CB1947FD1D5 /* DrinkDetectorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrinkDetectorApp.swift; sourceTree = "<group>"; };
+        A4BDC842753E493C8B747581 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+        174FB2CD0A0A49889C8D9C48 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+        822A3BE010D84E1D96407518 /* DetectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionView.swift; sourceTree = "<group>"; };
+        7E3CC499B9BB4725859FDE23 /* CameraPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreview.swift; sourceTree = "<group>"; };
+        03A48349FB4F4154B168CDA4 /* DrinkCameraController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrinkCameraController.swift; sourceTree = "<group>"; };
+        BB808C395EF9404B8F22D5C0 /* EventLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLogView.swift; sourceTree = "<group>"; };
+        96F08655DF5C4C1EB7CA3874 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+        B2C4FE06538C472A984D701A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        D5F2314F90F046FC8A08EB3D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        F2CFE1D10C444EF3BF439319 /* DrinkDetectorIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DrinkDetectorIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        1C83F2A8AB3D46218AC2D1B4 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        B4258F98F65A4BF0BEC9581B = {
+            isa = PBXGroup;
+            children = (
+                CD87AA56B83442C58B8755EB /* DrinkDetectorIOS */,
+                3E5E4F5A72F34668873F022D /* Products */,
+            );
+            sourceTree = "<group>";
+        };
+        CD87AA56B83442C58B8755EB /* DrinkDetectorIOS */ = {
+            isa = PBXGroup;
+            children = (
+                6400EC47CA5C4CB1947FD1D5 /* DrinkDetectorApp.swift */,
+                A4BDC842753E493C8B747581 /* Models.swift */,
+                174FB2CD0A0A49889C8D9C48 /* RootView.swift */,
+                822A3BE010D84E1D96407518 /* DetectionView.swift */,
+                7E3CC499B9BB4725859FDE23 /* CameraPreview.swift */,
+                03A48349FB4F4154B168CDA4 /* DrinkCameraController.swift */,
+                BB808C395EF9404B8F22D5C0 /* EventLogView.swift */,
+                96F08655DF5C4C1EB7CA3874 /* SettingsView.swift */,
+                B2C4FE06538C472A984D701A /* Assets.xcassets */,
+                D5F2314F90F046FC8A08EB3D /* Info.plist */,
+            );
+            path = DrinkDetectorIOS;
+            sourceTree = "<group>";
+        };
+        3E5E4F5A72F34668873F022D /* Products */ = {
+            isa = PBXGroup;
+            children = (
+                F2CFE1D10C444EF3BF439319 /* DrinkDetectorIOS.app */,
+            );
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        21776D0BE3384D6FA7F730AB /* DrinkDetectorIOS */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A411D11CC3294BB4A23DCA23 /* Build configuration list for PBXNativeTarget "DrinkDetectorIOS" */;
+            buildPhases = (
+                D43DF2E95CFD43BF8100D6FD /* Sources */,
+                1C83F2A8AB3D46218AC2D1B4 /* Frameworks */,
+                123B1FC55DCB4501B5590B6E /* Resources */,
+            );
+            buildRules = (
+            );
+            dependencies = (
+            );
+            name = DrinkDetectorIOS;
+            productName = DrinkDetectorIOS;
+            productReference = F2CFE1D10C444EF3BF439319 /* DrinkDetectorIOS.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        86C72F095AC14348928262AA /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                LastSwiftUpdateCheck = 1500;
+                LastUpgradeCheck = 1500;
+                TargetAttributes = {
+                    21776D0BE3384D6FA7F730AB = {
+                        CreatedOnToolsVersion = 15.0;
+                    };
+                };
+            };
+            buildConfigurationList = 86F614DD4E16468AA08906E7 /* Build configuration list for PBXProject "DrinkDetectorIOS" */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (
+                en,
+                Base,
+            );
+            mainGroup = B4258F98F65A4BF0BEC9581B;
+            productRefGroup = 3E5E4F5A72F34668873F022D /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (
+                21776D0BE3384D6FA7F730AB /* DrinkDetectorIOS */,
+            );
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        123B1FC55DCB4501B5590B6E /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                CDEFFE971E454E89A103192F /* Assets.xcassets in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        D43DF2E95CFD43BF8100D6FD /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                75E5B291AAF840EF80C59F7C /* DrinkDetectorApp.swift in Sources */,
+                41C5B73CA7FF4F73B2753C37 /* Models.swift in Sources */,
+                B99F0217E2E54CF4A61E0EA7 /* RootView.swift in Sources */,
+                6005357F67A74BB8B844B7EC /* DetectionView.swift in Sources */,
+                34AB39131DEA4E2893496F24 /* CameraPreview.swift in Sources */,
+                4303B4FC0EC448C7A746015D /* DrinkCameraController.swift in Sources */,
+                9FDE77CC68004E138C92EC7C /* EventLogView.swift in Sources */,
+                D611A63365F6424AAA974377 /* SettingsView.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        BDCD21731D15401F9205D947 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ANALYZER_NONNULL = YES;
+                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                CLANG_ENABLE_OBJC_WEAK = YES;
+                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                CLANG_WARN_BOOL_CONVERSION = YES;
+                CLANG_WARN_COMMA = YES;
+                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                CLANG_WARN_EMPTY_BODY = YES;
+                CLANG_WARN_ENUM_CONVERSION = YES;
+                CLANG_WARN_INFINITE_RECURSION = YES;
+                CLANG_WARN_INT_CONVERSION = YES;
+                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                CLANG_WARN_UNREACHABLE_CODE = YES;
+                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                ENABLE_TESTABILITY = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                GCC_DYNAMIC_NO_PIC = NO;
+                GCC_NO_COMMON_BLOCKS = YES;
+                GCC_OPTIMIZATION_LEVEL = 0;
+                GCC_PREPROCESSOR_DEFINITIONS = (
+                    "DEBUG=1",
+                    "$(inherited)",
+                );
+                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                GCC_WARN_UNUSED_FUNCTION = YES;
+                GCC_WARN_UNUSED_VARIABLE = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+                MTL_FAST_MATH = YES;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        C5614D219EBB4F6EB73A1DB2 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ANALYZER_NONNULL = YES;
+                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                CLANG_ENABLE_OBJC_WEAK = YES;
+                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                CLANG_WARN_BOOL_CONVERSION = YES;
+                CLANG_WARN_COMMA = YES;
+                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                CLANG_WARN_EMPTY_BODY = YES;
+                CLANG_WARN_ENUM_CONVERSION = YES;
+                CLANG_WARN_INFINITE_RECURSION = YES;
+                CLANG_WARN_INT_CONVERSION = YES;
+                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                CLANG_WARN_UNREACHABLE_CODE = YES;
+                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                ENABLE_NS_ASSERTIONS = NO;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                GCC_NO_COMMON_BLOCKS = YES;
+                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                GCC_WARN_UNUSED_FUNCTION = YES;
+                GCC_WARN_UNUSED_VARIABLE = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                MTL_ENABLE_DEBUG_INFO = NO;
+                MTL_FAST_MATH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                VALIDATE_PRODUCT = YES;
+            };
+            name = Release;
+        };
+        DCD12FB093AF4953AD52D8FE /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_ASSET_PATHS = "";
+                DEVELOPMENT_TEAM = "";
+                ENABLE_PREVIEWS = YES;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = DrinkDetectorIOS/Info.plist;
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/Frameworks",
+                );
+                MARKETING_VERSION = 1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = ru.bauman.DrinkDetectorIOS;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        7BB8028C00B64C1687540B23 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_ASSET_PATHS = "";
+                DEVELOPMENT_TEAM = "";
+                ENABLE_PREVIEWS = YES;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = DrinkDetectorIOS/Info.plist;
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/Frameworks",
+                );
+                MARKETING_VERSION = 1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = ru.bauman.DrinkDetectorIOS;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        86F614DD4E16468AA08906E7 /* Build configuration list for PBXProject "DrinkDetectorIOS" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                BDCD21731D15401F9205D947 /* Debug */,
+                C5614D219EBB4F6EB73A1DB2 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A411D11CC3294BB4A23DCA23 /* Build configuration list for PBXNativeTarget "DrinkDetectorIOS" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                DCD12FB093AF4953AD52D8FE /* Debug */,
+                7BB8028C00B64C1687540B23 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = 86C72F095AC14348928262AA /* Project object */;
+}
